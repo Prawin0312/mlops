@@ -1,0 +1,4 @@
+[core]
+    remote = delivery-dvc-s3
+['remote "delivery-dvc-s3"']
+    url = s3://delivery-logistics-mlops/data/
